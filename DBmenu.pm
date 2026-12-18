@@ -259,6 +259,9 @@ $dbmenu = <<"--EOS--" ;
 	<option value=\'SL3.0\'                    synonym=\"$db_synonym{'SL3.0'                   }\">$db_fullname{'SL3.0'                   }</option>
 	<option value=\'SL2.50\'                   synonym=\"$db_synonym{'SL2.50'                  }\">$db_fullname{'SL2.50'                  }</option>
 	<option value=\'SL2.4\'                    synonym=\"$db_synonym{'SL2.4'                   }\">$db_fullname{'SL2.4'                   }</option>
+	<option value=\'67_3_v5\'                  synonym=\"$db_synonym{'67_3_v5'                 }\">$db_fullname{'67_3_v5'                 }</option>
+	<option value=\'HQ-1315_v2.0\'             synonym=\"$db_synonym{'HQ-1315_v2.0'            }\">$db_fullname{'HQ-1315_v2.0'            }</option>
+	<option value=\'Gui5\'                     synonym=\"$db_synonym{'Gui5'                    }\">$db_fullname{'Gui5'                    }</option>
 	<option value=\'SME_r2.5.1\'               synonym=\"$db_synonym{'SME_r2.5.1'              }\">$db_fullname{'SME_r2.5.1'              }</option>
 	<option value=\'SolTub_3.0\'               synonym=\"$db_synonym{'SolTub_3.0'              }\">$db_fullname{'SolTub_3.0'              }</option>
 	<option value=\'Sorbi3\'                   synonym=\"$db_synonym{'Sorbi3'                  }\">$db_fullname{'Sorbi3'                  }</option>

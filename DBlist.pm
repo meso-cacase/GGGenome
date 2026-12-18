@@ -259,6 +259,9 @@ Zunla-1_v2.0             	172.18.8.72	28208	    	Capsicum annuum (Zunla-1) genom
 Chiltepin_v2.0           	172.18.8.72	28209	    	Capsicum annuum var. glabriusculum (Chiltepin) genome, release 2.0	Capsicum annuum var. glabriusculum;pepper
 CM3.6.1                  	172.18.8.72	28210	    	Cucumis melo genome, v3.6.1 (Jul, 2017)	Cucumis melo;melon
 SME_r2.5.1               	172.18.8.72	28211	    	Solanum melongena genome, r2.5.1	Solanum melongena;eggplant
+67_3_v5                  	172.18.8.135	29054	    	Solanum melongena genome, 67/3 v5 (Oct, 2025)	Solanum melongena;eggplant
+HQ-1315_v2.0             	172.18.8.135	29055	    	Solanum melongena genome, HQ-1315 v2.0	Solanum melongena;eggplant
+Gui5                     	172.18.8.135	29056	    	Solanum melongena genome, Gui5 (Jan, 2026)	Solanum melongena;eggplant
 Csativus_Gy14            	172.18.8.72	28212	    	Cucumis sativus (Gy14) genome, v1	Cucumis sativus;cucumber
 Cp4.1                    	172.18.8.72	28213	    	Cucurbita pepo subsp. pepo (Zucchini) genome, v4.1	Cucurbita pepo subsp. pepo;zucchini
 WCG_v1                   	172.18.8.72	28214	    	Citrullus lanatus subsp. vulgaris (Charleston Gray) genome, v1	Citrullus lanatus subsp. vulgaris;watermelon

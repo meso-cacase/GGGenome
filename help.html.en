@@ -416,6 +416,9 @@ Database:<br>&emsp;
 	<option value='SL3.0'                    synonym="Solanum lycopersicum;tomato">Solanum lycopersicum genome, SL3.00 (Feb, 2017)</option>
 	<option value='SL2.50'                   synonym="Solanum lycopersicum str. Heinz 1706;tomato">Solanum lycopersicum str. Heinz 1706 genome, SL2.50 (Oct, 2014)</option>
 	<option value='SL2.4'                    synonym="Solanum lycopersicum;tomato">Solanum lycopersicum genome, SL2.40 (Jan, 2011)</option>
+	<option value='67_3_v5'                  synonym="Solanum melongena;eggplant">Solanum melongena genome, 67/3 v5 (Oct, 2025)</option>
+	<option value='HQ-1315_v2.0'             synonym="Solanum melongena;eggplant">Solanum melongena genome, HQ-1315 v2.0</option>
+	<option value='Gui5'                     synonym="Solanum melongena;eggplant">Solanum melongena genome, Gui5 (Jan, 2026)</option>
 	<option value='SME_r2.5.1'               synonym="Solanum melongena;eggplant">Solanum melongena genome, r2.5.1</option>
 	<option value='SolTub_3.0'               synonym="Solanum tuberosum;potato">Solanum tuberosum genome, SolTub_3.0 (May, 2011)</option>
 	<option value='Sorbi3'                   synonym="Sorghum bicolor;sorghum">Sorghum bicolor genome, NCBIv3 (Jun, 2017)</option>
@@ -3988,6 +3991,33 @@ set_strand() ;
 	<td>Solanum lycopersicum
 	<td><a target='_blank' href='https://solgenomics.net/organism/Solanum_lycopersicum/genome'><!--
 		-->SL2.40 (Jan, 2011)</a>
+</tr>
+<tr>
+	<td><a href='/67_3_v5/'>67_3_v5</a>
+	<td>
+	<td>Plant
+	<td>Eggplant
+	<td>Solanum melongena
+	<td><a target='_blank' href='https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_965654775.1/'><!--
+		-->67/3 v5 (Oct, 2025)</a>
+</tr>
+<tr>
+	<td><a href='/HQ-1315_v2.0/'>HQ-1315_v2.0</a>
+	<td>
+	<td>Plant
+	<td>Eggplant
+	<td>Solanum melongena
+	<td><a target='_blank' href='http://210.22.121.250:8888/Eggplant/download/download'><!--
+		-->HQ-1315 v2.0</a>
+</tr>
+<tr>
+	<td><a href='/Gui5/'>Gui5</a>
+	<td>
+	<td>Plant
+	<td>Eggplant
+	<td>Solanum melongena
+	<td><a target='_blank' href='https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_054833465.1/'><!--
+		-->Gui5 (Jan, 2026)</a>
 </tr>
 <tr>
 	<td><a href='/SME_r2.5.1/'>SME_r2.5.1</a>
