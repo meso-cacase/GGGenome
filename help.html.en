@@ -177,6 +177,7 @@ Database:<br>&emsp;
 	<option value='mm9'                      synonym="Mus musculus">Mouse genome, NCBI37/mm9 (Jul, 2007)</option>
 	<option value='MSMv3'                    synonym="Mus musculus">Mouse genome, MSMv3</option>
 	<option value='JF1v2'                    synonym="Mus musculus">Mouse genome, JF1v2</option>
+	<option value='rn7'                      synonym="Rattus norvegicus">Rat genome, Wellcome Sanger Institute mRatBN7.2/rn7 (Nov, 2020)</option>
 	<option value='rn6'                      synonym="Rattus norvegicus">Rat genome, RGSC 6.0/rn6 (Jul, 2014)</option>
 	<option value='rn5'                      synonym="Rattus norvegicus">Rat genome, RGSC 5.0/rn5 (Mar, 2012)</option>
 	<option value='vicPac2'                  synonym="Vicugna pacos">Alpaca genome, Vicugna_pacos-2.0.1/vicPac2 (Mar, 2013)</option>
@@ -187,10 +188,12 @@ Database:<br>&emsp;
 	<option value='otoGar3'                  synonym="Otolemur garnettii">Bushbaby genome, Broad/otoGar3 (Mar, 2011)</option>
 	<option value='felCat8'                  synonym="Felis catus">Cat genome, ICGSC Felis_catus_8.0/felCat8 (Nov, 2014)</option>
 	<option value='felCat5'                  synonym="Felis catus">Cat genome, ICGSC Felis_catus 6.2/felCat5 (Sep, 2011)</option>
+	<option value='panTro6'                  synonym="Pan troglodytes">Chimpanzee genome, University of Washington Clint_PTRv2/panTro6 (Jan, 2018)</option>
 	<option value='panTro5'                  synonym="Pan troglodytes">Chimpanzee genome, Pan_tro 3.0/panTro5 (May, 2016)</option>
 	<option value='panTro4'                  synonym="Pan troglodytes">Chimpanzee genome, CSAC 2.1.4/panTro4 (Feb, 2011)</option>
 	<option value='criGri1'                  synonym="Cricetulus griseus">Chinese hamster genome, C_griseus_v1.0/criGri1 (Jul, 2013)</option>
 	<option value='manPen1'                  synonym="Manis pentadactyla">Chinese pangolin genome, M_pentadactyla-1.1.1/manPen1 (Aug, 2014)</option>
+	<option value='bosTau9'                  synonym="Bos taurus">Cow genome, USDA ARS ARS-UCD1.2/bosTau9 (Apr, 2018)</option>
 	<option value='bosTau8'                  synonym="Bos taurus">Cow genome, Bos_taurus_UMD_3.1.1/bosTau8 (Jun, 2014)</option>
 	<option value='bosTau7'                  synonym="Bos taurus">Cow genome, Btau_4.6.1/bosTau7 (Oct, 2011)</option>
 	<option value='macFas5'                  synonym="Macaca fascicularis">Crab-eating macaque genome, Macaca_fascicularis_5.0/macFas5 (Jun, 2013)</option>
@@ -209,6 +212,7 @@ Database:<br>&emsp;
 	<option value='dipOrd1'                  synonym="Dipodomys ordii">Kangaroo rat genome, Broad/dipOrd1 (Jul, 2008)</option>
 	<option value='galVar1'                  synonym="Galeopterus variegatus">Malayan flying lemur genome, G_variegatus-3.0.2/galVar1 (Jun, 2014)</option>
 	<option value='triMan1'                  synonym="Trichechus manatus latirostris">Manatee genome, Broad v1.0/triMan1 (Oct, 2011)</option>
+	<option value='calJac4'                  synonym="Callithrix jacchus">Marmoset genome, Callithrix_jacchus_cj1700_1.1/calJac4 (May, 2020)</option>
 	<option value='calJac3'                  synonym="Callithrix jacchus">Marmoset genome, WUGSC 3.2/calJac3 (Mar, 2009)</option>
 	<option value='pteVam1'                  synonym="Pteropus vampyrus">Megabat genome, Broad/pteVam1 (Jul, 2008)</option>
 	<option value='myoLuc2'                  synonym="Myotis lucifugus">Microbat genome, Broad Institute Myoluc2.0/myoLuc2 (Jul, 2010)</option>
@@ -248,6 +252,7 @@ Database:<br>&emsp;
 	<option value='gadMor1'                  synonym="Gadus morhua">Atlantic cod genome, Genofisk GadMor_May2010/gadMor1 (May, 2010)</option>
 	<option value='aptMan1'                  synonym="Apteryx australis;southern brown kiwi">Brown kiwi genome, MPI-EVA AptMant0/aptMan1 (Jun, 2015)</option>
 	<option value='melUnd1'                  synonym="Melopsittacus undulatus">Budgerigar genome, WUSTL v6.3/melUnd1 (Sep, 2011)</option>
+	<option value='galGal6'                  synonym="Gallus gallus">Chicken genome, Genome Reference Consortium GRCg6a/galGal6 (Mar, 2018)</option>
 	<option value='galGal5'                  synonym="Gallus gallus">Chicken genome, Gallus_gallus-5.0/galGal5 (Dec, 2015)</option>
 	<option value='galGal4'                  synonym="Gallus gallus">Chicken genome, ICGSC Gallus_gallus-4.0/galGal4 (Nov, 2011)</option>
 	<option value='latCha1'                  synonym="Latimeria chalumnae">Coelacanth genome, Broad/latCha1 (Aug, 2011)</option>
@@ -1487,6 +1492,15 @@ set_strand() ;
 		-->NCBI37/mm9 (Jul, 2007)</a>
 </tr>
 <tr>
+	<td><a href='/rn7/'>rn7</a>
+	<td>UCSC
+	<td>Mammal
+	<td>Rat
+	<td>Rattus norvegicus
+	<td><a target='_blank' href='https://genome.ucsc.edu/cgi-bin/hgGateway?db=rn7'><!--
+		-->Wellcome Sanger Institute mRatBN7.2/rn7 (Nov, 2020)</a>
+</tr>
+<tr>
 	<td><a href='/rn6/'>rn6</a>
 	<td>UCSC
 	<td>Mammal
@@ -1577,6 +1591,15 @@ set_strand() ;
 		-->ICGSC Felis_catus 6.2/felCat5 (Sep, 2011)</a>
 </tr>
 <tr>
+	<td><a href='/panTro6/'>panTro6</a>
+	<td>UCSC
+	<td>Mammal
+	<td>Chimpanzee
+	<td>Pan troglodytes
+	<td><a target='_blank' href='https://genome.ucsc.edu/cgi-bin/hgGateway?db=panTro6'><!--
+		-->University of Washington Clint_PTRv2/panTro6 (Jan, 2018)</a>
+</tr>
+<tr>
 	<td><a href='/panTro5/'>panTro5</a>
 	<td>UCSC
 	<td>Mammal
@@ -1611,6 +1634,15 @@ set_strand() ;
 	<td>Manis pentadactyla
 	<td><a target='_blank' href='https://genome.ucsc.edu/cgi-bin/hgGateway?db=manPen1'><!--
 		-->M_pentadactyla-1.1.1/manPen1 (Aug, 2014)</a>
+</tr>
+<tr>
+	<td><a href='/bosTau9/'>bosTau9</a>
+	<td>UCSC
+	<td>Mammal
+	<td>Cow
+	<td>Bos taurus
+	<td><a target='_blank' href='https://genome.ucsc.edu/cgi-bin/hgGateway?db=bosTau9'><!--
+		-->USDA ARS ARS-UCD1.2/bosTau9 (Apr, 2018)</a>
 </tr>
 <tr>
 	<td><a href='/bosTau8/'>bosTau8</a>
@@ -1773,6 +1805,15 @@ set_strand() ;
 	<td>Trichechus manatus latirostris
 	<td><a target='_blank' href='https://genome.ucsc.edu/cgi-bin/hgGateway?db=triMan1'><!--
 		-->Broad v1.0/triMan1 (Oct, 2011)</a>
+</tr>
+<tr>
+	<td><a href='/calJac4/'>calJac4</a>
+	<td>UCSC
+	<td>Mammal
+	<td>Marmoset
+	<td>Callithrix jacchus
+	<td><a target='_blank' href='https://genome.ucsc.edu/cgi-bin/hgGateway?db=calJac4'><!--
+		-->Callithrix_jacchus_cj1700_1.1/calJac4 (May, 2020)</a>
 </tr>
 <tr>
 	<td><a href='/calJac3/'>calJac3</a>
@@ -2124,6 +2165,15 @@ set_strand() ;
 	<td>Melopsittacus undulatus
 	<td><a target='_blank' href='https://genome.ucsc.edu/cgi-bin/hgGateway?db=melUnd1'><!--
 		-->WUSTL v6.3/melUnd1 (Sep, 2011)</a>
+</tr>
+<tr>
+	<td><a href='/galGal6/'>galGal6</a>
+	<td>UCSC
+	<td>Vertebrate
+	<td>Chicken
+	<td>Gallus gallus
+	<td><a target='_blank' href='https://genome.ucsc.edu/cgi-bin/hgGateway?db=galGal6'><!--
+		-->Genome Reference Consortium GRCg6a/galGal6 (Mar, 2018)</a>
 </tr>
 <tr>
 	<td><a href='/galGal5/'>galGal5</a>

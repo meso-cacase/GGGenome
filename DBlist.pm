@@ -154,6 +154,11 @@ ci3                      	172.18.8.76	28777	UCSC	Ciona intestinalis genome, Kyot
 anoGam3                  	172.18.8.76	28778	UCSC	A. gambiae genome, ICSAGA P3/anoGam3 (Nov, 2006)	Anopheles gambiae;african malaria mosquito
 apiMel3                  	172.18.8.76	28779	UCSC	A. mellifera genome, Baylor HGSC Amel_3.0/apiMel3 (May, 2005)	Apis mellifera;honeybee
 ce11                     	172.18.8.76	28780	UCSC	C. elegans genome, WS220/ce11 (Feb, 2013)	Caenorhabditis elegans;nematode worm
+bosTau9                  	172.18.8.76	28923	UCSC	Cow genome, USDA ARS ARS-UCD1.2/bosTau9 (Apr, 2018)	Bos taurus
+rn7                      	172.18.8.76	28924	UCSC	Rat genome, Wellcome Sanger Institute mRatBN7.2/rn7 (Nov, 2020)	Rattus norvegicus
+calJac4                  	172.18.8.76	28925	UCSC	Marmoset genome, Callithrix_jacchus_cj1700_1.1/calJac4 (May, 2020)	Callithrix jacchus
+panTro6                  	172.18.8.76	28926	UCSC	Chimpanzee genome, University of Washington Clint_PTRv2/panTro6 (Jan, 2018)	Pan troglodytes
+galGal6                  	172.18.8.76	28927	UCSC	Chicken genome, Genome Reference Consortium GRCg6a/galGal6 (Mar, 2018)	Gallus gallus
 OryAfe1.0                	172.18.8.76	28117	Ensembl	Aardvark genome, OryAfe1.0 (May, 2012)	Orycteropus afer
 PoeFor_5.1.2             	172.18.8.76	28118	Ensembl	Amazon molly genome, Poecilia_formosa-5.1.2 (Oct, 2013)	Poecilia formosa
 CSAV2.0                  	172.18.8.76	28119	Ensembl	Ciona savignyi genome, CSAV 2.0 (Oct, 2005)	Ciona savignyi;pacific transparent sea squirt
