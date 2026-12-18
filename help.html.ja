@@ -419,7 +419,7 @@ function set_strand(){
 	<option value='67_3_v5'                  synonym="Solanum melongena;eggplant">Solanum melongena genome, 67/3 v5 (Oct, 2025)</option>
 	<option value='HQ-1315_v2.0'             synonym="Solanum melongena;eggplant">Solanum melongena genome, HQ-1315 v2.0</option>
 	<option value='Gui5'                     synonym="Solanum melongena;eggplant">Solanum melongena genome, Gui5 (Jan, 2026)</option>
-	<option value='SME_r2.5.1'               synonym="Solanum melongena;eggplant">Solanum melongena genome, r2.5.1</option>
+	<option value='SME_r2.5.1'               synonym="Solanum melongena;eggplant">Solanum melongena genome, r2.5.1 (Sep, 2014)</option>
 	<option value='SolTub_3.0'               synonym="Solanum tuberosum;potato">Solanum tuberosum genome, SolTub_3.0 (May, 2011)</option>
 	<option value='Sorbi3'                   synonym="Sorghum bicolor;sorghum">Sorghum bicolor genome, NCBIv3 (Jun, 2017)</option>
 	<option value='Sorbi1'                   synonym="Sorghum bicolor;sorghum">Sorghum bicolor genome, Sorbi1 (Dec, 2007)</option>
@@ -4321,8 +4321,8 @@ set_strand() ;
 	<td>Eggplant
 	<td>ナス
 	<td>Solanum melongena
-	<td><a target='_blank' href='http://eggplant.kazusa.or.jp/'><!--
-		-->r2.5.1</a>
+	<td><a target='_blank' href='https://genome.kazusa.or.jp/species/?kgp_id=t3162873.K001'><!--
+		-->r2.5.1 (Sep, 2014)</a>
 </tr>
 <tr>
 	<td><a href='/WCG_v1/'>WCG_v1</a>

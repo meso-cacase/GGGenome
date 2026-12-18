@@ -258,7 +258,7 @@ Cmo_v1                   	172.18.8.72	28207	    	Cucurbita moschata (Rifu) genom
 Zunla-1_v2.0             	172.18.8.72	28208	    	Capsicum annuum (Zunla-1) genome, release 2.0	Capsicum annuum;pepper
 Chiltepin_v2.0           	172.18.8.72	28209	    	Capsicum annuum var. glabriusculum (Chiltepin) genome, release 2.0	Capsicum annuum var. glabriusculum;pepper
 CM3.6.1                  	172.18.8.72	28210	    	Cucumis melo genome, v3.6.1 (Jul, 2017)	Cucumis melo;melon
-SME_r2.5.1               	172.18.8.72	28211	    	Solanum melongena genome, r2.5.1	Solanum melongena;eggplant
+SME_r2.5.1               	172.18.8.72	28211	    	Solanum melongena genome, r2.5.1 (Sep, 2014)	Solanum melongena;eggplant
 67_3_v5                  	172.18.8.135	29054	    	Solanum melongena genome, 67/3 v5 (Oct, 2025)	Solanum melongena;eggplant
 HQ-1315_v2.0             	172.18.8.135	29055	    	Solanum melongena genome, HQ-1315 v2.0	Solanum melongena;eggplant
 Gui5                     	172.18.8.135	29056	    	Solanum melongena genome, Gui5 (Jan, 2026)	Solanum melongena;eggplant
