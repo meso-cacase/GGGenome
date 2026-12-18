@@ -193,6 +193,7 @@ Database:<br>&emsp;
 	<option value='panTro4'                  synonym="Pan troglodytes">Chimpanzee genome, CSAC 2.1.4/panTro4 (Feb, 2011)</option>
 	<option value='criGri1'                  synonym="Cricetulus griseus">Chinese hamster genome, C_griseus_v1.0/criGri1 (Jul, 2013)</option>
 	<option value='manPen1'                  synonym="Manis pentadactyla">Chinese pangolin genome, M_pentadactyla-1.1.1/manPen1 (Aug, 2014)</option>
+	<option value='ARS-UCD2.0'               synonym="Bos taurus">Cow genome, ARS-UCD2.0 (Jul, 2023)</option>
 	<option value='bosTau9'                  synonym="Bos taurus">Cow genome, USDA ARS ARS-UCD1.2/bosTau9 (Apr, 2018)</option>
 	<option value='bosTau8'                  synonym="Bos taurus">Cow genome, Bos_taurus_UMD_3.1.1/bosTau8 (Jun, 2014)</option>
 	<option value='bosTau7'                  synonym="Bos taurus">Cow genome, Btau_4.6.1/bosTau7 (Oct, 2011)</option>
@@ -208,6 +209,8 @@ Database:<br>&emsp;
 	<option value='chlSab2'                  synonym="Chlorocebus sabaeus">Green monkey genome, Chlorocebus_sabeus 1.1/chlSab2 (Mar, 2014)</option>
 	<option value='cavPor3'                  synonym="Cavia porcellus">Guinea pig genome, Broad/cavPor3 (Feb, 2008)</option>
 	<option value='eriEur2'                  synonym="Erinaceus europaeus">Hedgehog genome, EriEur2.0/eriEur2 (May, 2012)</option>
+	<option value='TB-T2T'                   synonym="Equus caballus">Horse genome, TB-T2T (Aug, 2024)</option>
+	<option value='equCab3'                  synonym="Equus caballus">Horse genome, EquCab3.0/equCab3 (Jan, 2018)</option>
 	<option value='equCab2'                  synonym="Equus caballus">Horse genome, Broad/equCab2 (Sep, 2007)</option>
 	<option value='dipOrd1'                  synonym="Dipodomys ordii">Kangaroo rat genome, Broad/dipOrd1 (Jul, 2008)</option>
 	<option value='galVar1'                  synonym="Galeopterus variegatus">Malayan flying lemur genome, G_variegatus-3.0.2/galVar1 (Jun, 2014)</option>
@@ -234,6 +237,7 @@ Database:<br>&emsp;
 	<option value='rheMac8'                  synonym="Macaca mulatta">Rhesus genome, BCM Mmul_8.0.1/rheMac8 (Nov, 2015)</option>
 	<option value='rheMac3'                  synonym="Macaca mulatta">Rhesus genome, BGI CR_1.0/rheMac3 (Oct, 2010)</option>
 	<option value='proCap1'                  synonym="Procavia capensis;cape hyrax">Rock hyrax genome, Broad/proCap1 (Jul, 2008)</option>
+	<option value='ARS-UI_Ramb_v2.0'         synonym="Ovis aries">Sheep genome, ARS-UI_Ramb_v2.0 (Feb, 2021)</option>
 	<option value='oviAri4'                  synonym="Ovis aries">Sheep genome, ISGC Oar_v4.0/oviAri4 (Nov, 2015)</option>
 	<option value='oviAri3'                  synonym="Ovis aries">Sheep genome, ISGC Oar_v3.1/oviAri3 (Aug, 2012)</option>
 	<option value='sorAra2'                  synonym="Sorex araneus">Shrew genome, Broad/sorAra2 (Aug, 2008)</option>
@@ -252,6 +256,7 @@ Database:<br>&emsp;
 	<option value='gadMor1'                  synonym="Gadus morhua">Atlantic cod genome, Genofisk GadMor_May2010/gadMor1 (May, 2010)</option>
 	<option value='aptMan1'                  synonym="Apteryx australis;southern brown kiwi">Brown kiwi genome, MPI-EVA AptMant0/aptMan1 (Jun, 2015)</option>
 	<option value='melUnd1'                  synonym="Melopsittacus undulatus">Budgerigar genome, WUSTL v6.3/melUnd1 (Sep, 2011)</option>
+	<option value='GRCg7b'                   synonym="Gallus gallus">Chicken genome, bGalGal1.mat.broiler.GRCg7b (Jan, 2021)</option>
 	<option value='galGal6'                  synonym="Gallus gallus">Chicken genome, Genome Reference Consortium GRCg6a/galGal6 (Mar, 2018)</option>
 	<option value='galGal5'                  synonym="Gallus gallus">Chicken genome, Gallus_gallus-5.0/galGal5 (Dec, 2015)</option>
 	<option value='galGal4'                  synonym="Gallus gallus">Chicken genome, ICGSC Gallus_gallus-4.0/galGal4 (Nov, 2011)</option>
@@ -1636,6 +1641,15 @@ set_strand() ;
 		-->M_pentadactyla-1.1.1/manPen1 (Aug, 2014)</a>
 </tr>
 <tr>
+	<td><a href='/ARS-UCD2.0/'>ARS-UCD2.0</a>
+	<td>UCSC
+	<td>Mammal
+	<td>Cow
+	<td>Bos taurus
+	<td><a target='_blank' href='https://genome.ucsc.edu/cgi-bin/hgGateway?db=GCF_002263795.3'><!--
+		-->ARS-UCD2.0 (Jul, 2023)</a>
+</tr>
+<tr>
 	<td><a href='/bosTau9/'>bosTau9</a>
 	<td>UCSC
 	<td>Mammal
@@ -1769,6 +1783,24 @@ set_strand() ;
 	<td>Erinaceus europaeus
 	<td><a target='_blank' href='https://genome.ucsc.edu/cgi-bin/hgGateway?db=eriEur2'><!--
 		-->EriEur2.0/eriEur2 (May, 2012)</a>
+</tr>
+<tr>
+	<td><a href='/TB-T2T/'>TB-T2T</a>
+	<td>UCSC
+	<td>Mammal
+	<td>Horse
+	<td>Equus caballus
+	<td><a target='_blank' href='https://genome.ucsc.edu/cgi-bin/hgGateway?db=GCF_041296265.1'><!--
+		-->TB-T2T (Aug, 2024)</a>
+</tr>
+<tr>
+	<td><a href='/equCab3/'>equCab3</a>
+	<td>UCSC
+	<td>Mammal
+	<td>Horse
+	<td>Equus caballus
+	<td><a target='_blank' href='https://genome.ucsc.edu/cgi-bin/hgGateway?db=equCab3'><!--
+		-->EquCab3.0/equCab3 (Jan, 2018)</a>
 </tr>
 <tr>
 	<td><a href='/equCab2/'>equCab2</a>
@@ -2005,6 +2037,15 @@ set_strand() ;
 		-->Broad/proCap1 (Jul, 2008)</a>
 </tr>
 <tr>
+	<td><a href='/ARS-UI_Ramb_v2.0/'>ARS-UI_Ramb_v2.0</a>
+	<td>UCSC
+	<td>Mammal
+	<td>Sheep
+	<td>Ovis aries
+	<td><a target='_blank' href='https://genome.ucsc.edu/cgi-bin/hgGateway?db=GCF_016772045.1'><!--
+		-->ARS-UI_Ramb_v2.0 (Feb, 2021)</a>
+</tr>
+<tr>
 	<td><a href='/oviAri4/'>oviAri4</a>
 	<td>UCSC
 	<td>Mammal
@@ -2165,6 +2206,15 @@ set_strand() ;
 	<td>Melopsittacus undulatus
 	<td><a target='_blank' href='https://genome.ucsc.edu/cgi-bin/hgGateway?db=melUnd1'><!--
 		-->WUSTL v6.3/melUnd1 (Sep, 2011)</a>
+</tr>
+<tr>
+	<td><a href='/GRCg7b/'>GRCg7b</a>
+	<td>UCSC
+	<td>Vertebrate
+	<td>Chicken
+	<td>Gallus gallus
+	<td><a target='_blank' href='https://genome.ucsc.edu/cgi-bin/hgGateway?db=GCF_016699485.2'><!--
+		-->bGalGal1.mat.broiler.GRCg7b (Jan, 2021)</a>
 </tr>
 <tr>
 	<td><a href='/galGal6/'>galGal6</a>

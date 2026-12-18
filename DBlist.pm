@@ -159,6 +159,11 @@ rn7                      	172.18.8.76	28924	UCSC	Rat genome, Wellcome Sanger Ins
 calJac4                  	172.18.8.76	28925	UCSC	Marmoset genome, Callithrix_jacchus_cj1700_1.1/calJac4 (May, 2020)	Callithrix jacchus
 panTro6                  	172.18.8.76	28926	UCSC	Chimpanzee genome, University of Washington Clint_PTRv2/panTro6 (Jan, 2018)	Pan troglodytes
 galGal6                  	172.18.8.76	28927	UCSC	Chicken genome, Genome Reference Consortium GRCg6a/galGal6 (Mar, 2018)	Gallus gallus
+ARS-UCD2.0               	172.18.8.137	29068	UCSC	Cow genome, ARS-UCD2.0 (Jul, 2023)	Bos taurus
+GRCg7b                   	172.18.8.137	29070	UCSC	Chicken genome, bGalGal1.mat.broiler.GRCg7b (Jan, 2021)	Gallus gallus
+ARS-UI_Ramb_v2.0         	172.18.8.137	29071	UCSC	Sheep genome, ARS-UI_Ramb_v2.0 (Feb, 2021)	Ovis aries
+equCab3                  	172.18.8.137	29072	UCSC	Horse genome, EquCab3.0/equCab3 (Jan, 2018)	Equus caballus
+TB-T2T                   	172.18.8.137	29073	UCSC	Horse genome, TB-T2T (Aug, 2024)	Equus caballus
 OryAfe1.0                	172.18.8.76	28117	Ensembl	Aardvark genome, OryAfe1.0 (May, 2012)	Orycteropus afer
 PoeFor_5.1.2             	172.18.8.76	28118	Ensembl	Amazon molly genome, Poecilia_formosa-5.1.2 (Oct, 2013)	Poecilia formosa
 CSAV2.0                  	172.18.8.76	28119	Ensembl	Ciona savignyi genome, CSAV 2.0 (Oct, 2005)	Ciona savignyi;pacific transparent sea squirt

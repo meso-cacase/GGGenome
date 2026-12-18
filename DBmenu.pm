@@ -36,6 +36,7 @@ $dbmenu = <<"--EOS--" ;
 	<option value=\'panTro4\'                  synonym=\"$db_synonym{'panTro4'                 }\">$db_fullname{'panTro4'                 }</option>
 	<option value=\'criGri1\'                  synonym=\"$db_synonym{'criGri1'                 }\">$db_fullname{'criGri1'                 }</option>
 	<option value=\'manPen1\'                  synonym=\"$db_synonym{'manPen1'                 }\">$db_fullname{'manPen1'                 }</option>
+	<option value=\'ARS-UCD2.0\'               synonym=\"$db_synonym{'ARS-UCD2.0'              }\">$db_fullname{'ARS-UCD2.0'              }</option>
 	<option value=\'bosTau9\'                  synonym=\"$db_synonym{'bosTau9'                 }\">$db_fullname{'bosTau9'                 }</option>
 	<option value=\'bosTau8\'                  synonym=\"$db_synonym{'bosTau8'                 }\">$db_fullname{'bosTau8'                 }</option>
 	<option value=\'bosTau7\'                  synonym=\"$db_synonym{'bosTau7'                 }\">$db_fullname{'bosTau7'                 }</option>
@@ -51,6 +52,8 @@ $dbmenu = <<"--EOS--" ;
 	<option value=\'chlSab2\'                  synonym=\"$db_synonym{'chlSab2'                 }\">$db_fullname{'chlSab2'                 }</option>
 	<option value=\'cavPor3\'                  synonym=\"$db_synonym{'cavPor3'                 }\">$db_fullname{'cavPor3'                 }</option>
 	<option value=\'eriEur2\'                  synonym=\"$db_synonym{'eriEur2'                 }\">$db_fullname{'eriEur2'                 }</option>
+	<option value=\'TB-T2T\'                   synonym=\"$db_synonym{'TB-T2T'                  }\">$db_fullname{'TB-T2T'                  }</option>
+	<option value=\'equCab3\'                  synonym=\"$db_synonym{'equCab3'                 }\">$db_fullname{'equCab3'                 }</option>
 	<option value=\'equCab2\'                  synonym=\"$db_synonym{'equCab2'                 }\">$db_fullname{'equCab2'                 }</option>
 	<option value=\'dipOrd1\'                  synonym=\"$db_synonym{'dipOrd1'                 }\">$db_fullname{'dipOrd1'                 }</option>
 	<option value=\'galVar1\'                  synonym=\"$db_synonym{'galVar1'                 }\">$db_fullname{'galVar1'                 }</option>
@@ -77,6 +80,7 @@ $dbmenu = <<"--EOS--" ;
 	<option value=\'rheMac8\'                  synonym=\"$db_synonym{'rheMac8'                 }\">$db_fullname{'rheMac8'                 }</option>
 	<option value=\'rheMac3\'                  synonym=\"$db_synonym{'rheMac3'                 }\">$db_fullname{'rheMac3'                 }</option>
 	<option value=\'proCap1\'                  synonym=\"$db_synonym{'proCap1'                 }\">$db_fullname{'proCap1'                 }</option>
+	<option value=\'ARS-UI_Ramb_v2.0\'         synonym=\"$db_synonym{'ARS-UI_Ramb_v2.0'        }\">$db_fullname{'ARS-UI_Ramb_v2.0'        }</option>
 	<option value=\'oviAri4\'                  synonym=\"$db_synonym{'oviAri4'                 }\">$db_fullname{'oviAri4'                 }</option>
 	<option value=\'oviAri3\'                  synonym=\"$db_synonym{'oviAri3'                 }\">$db_fullname{'oviAri3'                 }</option>
 	<option value=\'sorAra2\'                  synonym=\"$db_synonym{'sorAra2'                 }\">$db_fullname{'sorAra2'                 }</option>
@@ -95,6 +99,7 @@ $dbmenu = <<"--EOS--" ;
 	<option value=\'gadMor1\'                  synonym=\"$db_synonym{'gadMor1'                 }\">$db_fullname{'gadMor1'                 }</option>
 	<option value=\'aptMan1\'                  synonym=\"$db_synonym{'aptMan1'                 }\">$db_fullname{'aptMan1'                 }</option>
 	<option value=\'melUnd1\'                  synonym=\"$db_synonym{'melUnd1'                 }\">$db_fullname{'melUnd1'                 }</option>
+	<option value=\'GRCg7b\'                   synonym=\"$db_synonym{'GRCg7b'                  }\">$db_fullname{'GRCg7b'                  }</option>
 	<option value=\'galGal6\'                  synonym=\"$db_synonym{'galGal6'                 }\">$db_fullname{'galGal6'                 }</option>
 	<option value=\'galGal5\'                  synonym=\"$db_synonym{'galGal5'                 }\">$db_fullname{'galGal5'                 }</option>
 	<option value=\'galGal4\'                  synonym=\"$db_synonym{'galGal4'                 }\">$db_fullname{'galGal4'                 }</option>

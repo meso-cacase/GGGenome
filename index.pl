@@ -1104,7 +1104,15 @@ my $pos     = $_[1] // '' ;
 my $pos_end = $_[2] // '' ;
 my $db      = $_[3] // '' ;
 
-(grep {$source{$db} eq 'UCSC'} keys(%source)) ?
+(grep {$source{$db} eq 'UCSC'} keys(%source) and
+	eval {
+		# GenArk のゲノムのみ $db をアセンブリIDに変換
+		$db eq 'ARS-UCD2.0'       and $db = 'GCF_002263795.3' ;
+		$db eq 'GRCg7b'           and $db = 'GCF_016699485.2' ;
+		$db eq 'ARS-UI_Ramb_v2.0' and $db = 'GCF_016772045.1' ;
+		$db eq 'TB-T2T'           and $db = 'GCF_041296265.1' ;
+		1
+	}) ?
 	return "<a class=a target='_blank' href='" .
 	       "https://genome.ucsc.edu/cgi-bin/hgTracks?" .
 	       "db=$db&position=$name%3A$pos-$pos_end'>$name:$pos-$pos_end</a>" :
