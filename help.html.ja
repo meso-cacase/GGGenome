@@ -904,6 +904,9 @@ function set_strand(){
 	<option value='refseq90'                 synonym="">RefSeq complete RNA release 90 (Sep, 2018)</option>
 	<option value='refseq80'                 synonym="">RefSeq complete RNA release 80 (Jan, 2017)</option>
 	<option value='refseq70'                 synonym="">RefSeq complete RNA release 70 (May, 2015)</option>
+	<option value='hs_refseq235'             synonym="Homo sapiens">RefSeq human RNA release 235 (May, 2026)</option>
+	<option value='hsnm_refseq235'           synonym="Homo sapiens">RefSeq human RNA (NM/NR) release 235 (May, 2026)</option>
+	<option value='hsxm_refseq235'           synonym="Homo sapiens">RefSeq human RNA (XM/XR) release 235 (May, 2026)</option>
 	<option value='hs_refseq230'             synonym="Homo sapiens">RefSeq human RNA release 230 (May, 2025)</option>
 	<option value='hsnm_refseq230'           synonym="Homo sapiens">RefSeq human RNA (NM/NR) release 230 (May, 2025)</option>
 	<option value='hsxm_refseq230'           synonym="Homo sapiens">RefSeq human RNA (XM/XR) release 230 (May, 2025)</option>
@@ -934,6 +937,9 @@ function set_strand(){
 	<option value='hs_refseq70'              synonym="Homo sapiens">RefSeq human RNA release 70 (May, 2015)</option>
 	<option value='hsnm_refseq70'            synonym="Homo sapiens">RefSeq human RNA (NM/NR) release 70 (May, 2015)</option>
 	<option value='hsxm_refseq70'            synonym="Homo sapiens">RefSeq human RNA (XM/XR) release 70 (May, 2015)</option>
+	<option value='mm_refseq235'             synonym="Mus musculus">RefSeq mouse RNA release 235 (May, 2026)</option>
+	<option value='mmnm_refseq235'           synonym="Mus musculus">RefSeq mouse RNA (NM/NR) release 235 (May, 2026)</option>
+	<option value='mmxm_refseq235'           synonym="Mus musculus">RefSeq mouse RNA (XM/XR) release 235 (May, 2026)</option>
 	<option value='mm_refseq230'             synonym="Mus musculus">RefSeq mouse RNA release 230 (May, 2025)</option>
 	<option value='mmnm_refseq230'           synonym="Mus musculus">RefSeq mouse RNA (NM/NR) release 230 (May, 2025)</option>
 	<option value='mmxm_refseq230'           synonym="Mus musculus">RefSeq mouse RNA (XM/XR) release 230 (May, 2025)</option>
@@ -964,6 +970,9 @@ function set_strand(){
 	<option value='mm_refseq70'              synonym="Mus musculus">RefSeq mouse RNA release 70 (May, 2015)</option>
 	<option value='mmnm_refseq70'            synonym="Mus musculus">RefSeq mouse RNA (NM/NR) release 70 (May, 2015)</option>
 	<option value='mmxm_refseq70'            synonym="Mus musculus">RefSeq mouse RNA (XM/XR) release 70 (May, 2015)</option>
+	<option value='rn_refseq235'             synonym="Rattus norvegicus">RefSeq rat RNA release 235 (May, 2026)</option>
+	<option value='rnnm_refseq235'           synonym="Rattus norvegicus">RefSeq rat RNA (NM/NR) release 235 (May, 2026)</option>
+	<option value='rnxm_refseq235'           synonym="Rattus norvegicus">RefSeq rat RNA (XM/XR) release 235 (May, 2026)</option>
 	<option value='rn_refseq230'             synonym="Rattus norvegicus">RefSeq rat RNA release 230 (May, 2025)</option>
 	<option value='rnnm_refseq230'           synonym="Rattus norvegicus">RefSeq rat RNA (NM/NR) release 230 (May, 2025)</option>
 	<option value='rnxm_refseq230'           synonym="Rattus norvegicus">RefSeq rat RNA (XM/XR) release 230 (May, 2025)</option>
@@ -9202,6 +9211,33 @@ set_strand() ;
 	<td>RefSeq complete RNA release 70 (May, 2015)
 </tr>
 <tr>
+	<td><a href='/hs_refseq235/'>hs_refseq235</a>
+	<td>RefSeq
+	<td>Mammal
+	<td>Human
+	<td>ヒト
+	<td>Homo sapiens
+	<td>RefSeq human RNA release 235 (May, 2026)
+</tr>
+<tr>
+	<td><a href='/hsnm_refseq235/'>hsnm_refseq235</a>
+	<td>RefSeq
+	<td>Mammal
+	<td>Human
+	<td>ヒト
+	<td>Homo sapiens
+	<td>RefSeq human RNA (NM/NR) release 235 (May, 2026)
+</tr>
+<tr>
+	<td><a href='/hsxm_refseq235/'>hsxm_refseq235</a>
+	<td>RefSeq
+	<td>Mammal
+	<td>Human
+	<td>ヒト
+	<td>Homo sapiens
+	<td>RefSeq human RNA (XM/XR) release 235 (May, 2026)
+</tr>
+<tr>
 	<td><a href='/hs_refseq230/'>hs_refseq230</a>
 	<td>RefSeq
 	<td>Mammal
@@ -9481,6 +9517,33 @@ set_strand() ;
 	<td>RefSeq human RNA release 60 (Jul, 2013)
 </tr>
 <tr>
+	<td><a href='/mm_refseq235/'>mm_refseq235</a>
+	<td>RefSeq
+	<td>Mammal
+	<td>Mouse
+	<td>マウス
+	<td>Mus musculus
+	<td>RefSeq mouse RNA release 235 (May, 2026)
+</tr>
+<tr>
+	<td><a href='/mmnm_refseq235/'>mmnm_refseq235</a>
+	<td>RefSeq
+	<td>Mammal
+	<td>Mouse
+	<td>マウス
+	<td>Mus musculus
+	<td>RefSeq mouse RNA (NM/NR) release 235 (May, 2026)
+</tr>
+<tr>
+	<td><a href='/mmxm_refseq235/'>mmxm_refseq235</a>
+	<td>RefSeq
+	<td>Mammal
+	<td>Mouse
+	<td>マウス
+	<td>Mus musculus
+	<td>RefSeq mouse RNA (XM/XR) release 235 (May, 2026)
+</tr>
+<tr>
 	<td><a href='/mm_refseq230/'>mm_refseq230</a>
 	<td>RefSeq
 	<td>Mammal
@@ -9758,6 +9821,33 @@ set_strand() ;
 	<td>マウス
 	<td>Mus musculus
 	<td>RefSeq mouse RNA release 60 (Jul, 2013)
+</tr>
+<tr>
+	<td><a href='/rn_refseq235/'>rn_refseq235</a>
+	<td>RefSeq
+	<td>Mammal
+	<td>Rat
+	<td>ラット
+	<td>Rattus norvegicus
+	<td>RefSeq rat RNA release 235 (May, 2026)
+</tr>
+<tr>
+	<td><a href='/rnnm_refseq235/'>rnnm_refseq235</a>
+	<td>RefSeq
+	<td>Mammal
+	<td>Rat
+	<td>ラット
+	<td>Rattus norvegicus
+	<td>RefSeq rat RNA (NM/NR) release 235 (May, 2026)
+</tr>
+<tr>
+	<td><a href='/rnxm_refseq235/'>rnxm_refseq235</a>
+	<td>RefSeq
+	<td>Mammal
+	<td>Rat
+	<td>ラット
+	<td>Rattus norvegicus
+	<td>RefSeq rat RNA (XM/XR) release 235 (May, 2026)
 </tr>
 <tr>
 	<td><a href='/rn_refseq230/'>rn_refseq230</a>

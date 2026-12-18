@@ -860,6 +860,15 @@ mmxm_refseq230           	172.18.8.137	29018	RefSeq   	RefSeq mouse RNA (XM/XR) 
 rn_refseq230             	172.18.8.137	29019	RefSeq   	RefSeq rat RNA release 230 (May, 2025)	Rattus norvegicus
 rnnm_refseq230           	172.18.8.137	29020	RefSeq   	RefSeq rat RNA (NM/NR) release 230 (May, 2025)	Rattus norvegicus
 rnxm_refseq230           	172.18.8.137	29021	RefSeq   	RefSeq rat RNA (XM/XR) release 230 (May, 2025)	Rattus norvegicus
+hs_refseq235             	172.18.8.138	29043	RefSeq   	RefSeq human RNA release 235 (May, 2026)	Homo sapiens
+hsnm_refseq235           	172.18.8.138	29044	RefSeq   	RefSeq human RNA (NM/NR) release 235 (May, 2026)	Homo sapiens
+hsxm_refseq235           	172.18.8.138	29045	RefSeq   	RefSeq human RNA (XM/XR) release 235 (May, 2026)	Homo sapiens
+mm_refseq235             	172.18.8.138	29046	RefSeq   	RefSeq mouse RNA release 235 (May, 2026)	Mus musculus
+mmnm_refseq235           	172.18.8.138	29047	RefSeq   	RefSeq mouse RNA (NM/NR) release 235 (May, 2026)	Mus musculus
+mmxm_refseq235           	172.18.8.138	29048	RefSeq   	RefSeq mouse RNA (XM/XR) release 235 (May, 2026)	Mus musculus
+rn_refseq235             	172.18.8.138	29049	RefSeq   	RefSeq rat RNA release 235 (May, 2026)	Rattus norvegicus
+rnnm_refseq235           	172.18.8.138	29050	RefSeq   	RefSeq rat RNA (NM/NR) release 235 (May, 2026)	Rattus norvegicus
+rnxm_refseq235           	172.18.8.138	29051	RefSeq   	RefSeq rat RNA (XM/XR) release 235 (May, 2026)	Rattus norvegicus
 hg19_pre_mRNA_refGene171101	172.18.8.75	28719	         	Human pre mRNA, refGene 171101 on hg19	Homo sapiens
 hg19_pre_mRNA_FANTOMlv1  	172.18.8.75	28720	         	Human pre mRNA, FANTOM lv1 on hg19	Homo sapiens
 hg19_pre_mRNA_FANTOMlv4  	172.18.8.75	28721	         	Human pre mRNA, FANTOM lv4 on hg19	Homo sapiens
