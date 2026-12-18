@@ -759,7 +759,8 @@ refseq230                	172.18.8.137	29012	RefSeq   	RefSeq complete RNA relea
 refseq232                	172.18.8.136	27492	RefSeq   	RefSeq complete RNA release 232 (Sep, 2025)	
 refseq233                	172.18.8.137	27493	RefSeq   	RefSeq complete RNA release 233 (Jan, 2026)	
 refseq235                	172.18.8.138	29042	RefSeq   	RefSeq complete RNA release 235 (May, 2026)	
-refseq                   	172.18.8.138	29042	RefSeq   	RefSeq complete RNA release 235 (May, 2026)	
+refseq236                	172.18.8.135	27496	RefSeq   	RefSeq complete RNA release 236 (Jul, 2026)	
+refseq                   	172.18.8.135	27496	RefSeq   	RefSeq complete RNA release 236 (Jul, 2026)	
 hs_refseq                	172.18.8.75	28691	RefSeq   	RefSeq human RNA release 60 (Jul, 2013)	Homo sapiens
 mm_refseq                	172.18.8.75	28692	RefSeq   	RefSeq mouse RNA release 60 (Jul, 2013)	Mus musculus
 hg19_pre_mRNA            	172.18.8.75	28693	         	Human pre mRNA, Bits DB (Dec, 2014)	Homo sapiens
