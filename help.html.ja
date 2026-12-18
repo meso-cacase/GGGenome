@@ -68,8 +68,8 @@ $(document).ready(function(){
 <!--
 function set_db(){
 	var db ;
-	if (location.pathname.match(/\/(\w+)\/(\d+\/)?((\+|\-)\/)?help.html$/)){
-		db = location.pathname.match(/\/(\w+)\/(\d+\/)?((\+|\-)\/)?help.html$/)[1] ;
+	if (location.pathname.match(/\/([-\w.]+)\/(\d+\/)?((\+|\-)\/)?help.html$/)){
+		db = location.pathname.match(/\/([-\w.]+)\/(\d+\/)?((\+|\-)\/)?help.html$/)[1] ;
 		document.gggenome.db.value = db ;
 		if (document.gggenome.db.selectedIndex < 0){
 			document.gggenome.db.value = 'hg38' ;
